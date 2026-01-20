@@ -1,0 +1,516 @@
+ url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    background: url(../../images/index.jpg) no-repeat center center fixed;
+    background-size: cover !important;
+    background-attachment: fixed;
+    font-family: 'Poppins', 'TR Century Gothic', Arial, sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Ensure background works on all browsers */
+@supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
+    .form-signin {
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+    }
+}
+
+/* Modern Font Faces */
+@font-face {
+    font-family: 'hetilica';
+    src: url('hetilica.ttf') format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'TR Century Gothic';
+    src: url('TR Century Gothic.ttf') format('truetype');
+    font-display: swap;
+}
+
+/* Container for centering content */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+/* Logo Styles */
+.index_logo {
+    max-height: 180px;
+    width: auto;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.index_logo:hover {
+    transform: scale(1.05);
+}
+
+/* Title Section */
+.title_index {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 0 15px;
+}
+
+.title {
+    margin: 0 auto 30px;
+    max-width: 800px;
+}
+
+.title h3 {
+    color: #fff;
+    font-size: 3rem;
+    margin: 0;
+    padding: 10px 0;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    line-height: 1.2;
+}
+
+.title h3 p {
+    margin-top: 10px;
+    font-size: 1.5rem;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+.chmsc {
+    font-weight: 600;
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    text-align: center;
+    opacity: 0.9;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.motto {
+    margin-top: 20px;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.8);
+    color: #fff;
+    text-align: center;
+}
+
+.motto p:first-child {
+    font-size: 1.8rem !important;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.motto p {
+    font-size: 1.2rem;
+    margin: 5px 0;
+    opacity: 0.95;
+}
+
+/* Login Form Styles */
+#login {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#login .form-signin {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+#login .form-signin:first-child {
+    margin-top: 0;
+}
+
+#login .form-signin-heading {
+    color: #333;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#login .form-signin .checkbox {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+}
+
+.form-control:focus {
+    border-color: #3B5998;
+    box-shadow: 0 0 0 3px rgba(59, 89, 152, 0.2);
+    outline: none;
+}
+
+/* Button Styles */
+.btn-info {
+    background: linear-gradient(135deg, #3B5998, #2d4373) !important;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-info:hover {
+    background: linear-gradient(135deg, #2d4373, #1e2e4f) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(59, 89, 152, 0.4);
+}
+
+.btn-info:active {
+    transform: translateY(0);
+}
+
+/* Navigation in Login Page */
+#login .navbar {
+    margin-top: 20px !important;
+    background: transparent;
+}
+
+#login .navbar-inner {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0;
+}
+
+#login .navbar .nav > li > a {
+    color: #fff !important;
+    padding: 10px 15px;
+    text-decoration: none;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+#login .navbar .nav > li > a:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.index-footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+}
+
+footer {
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    text-align: center;
+}
+
+/* Responsive Design */
+
+/* Small devices (phones, 320px to 480px) */
+@media only screen and (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .index_logo {
+        max-height: 120px;
+        margin: 20px auto;
+        display: block;
+    }
+    
+    .title {
+        margin: 0 auto 20px !important;
+    }
+    
+    .title h3 {
+        font-size: 2rem !important;
+        padding: 10px 0;
+    }
+    
+    .chmsc {
+        display: block;
+        font-size: 0.9rem !important;
+        margin-left: 0;
+        text-align: center;
+    }
+    
+    .motto {
+        display: block;
+        margin-top: 15px;
+    }
+    
+    .motto p:first-child {
+        font-size: 1.4rem !important;
+    }
+    
+    .motto p {
+        font-size: 1rem;
+    }
+    
+    #login .form-signin {
+        padding: 20px;
+        margin: 0 auto;
+        max-width: 100%;
+    }
+    
+    #login .form-signin:first-child {
+        margin-top: 0 !important;
+    }
+    
+    #login .form-signin-heading {
+        font-size: 1.3rem;
+    }
+    
+    .form-control {
+        padding: 10px 12px;
+        font-size: 16px; /* Prevents iOS zoom */
+    }
+    
+    footer {
+        margin-right: 0;
+        margin-top: 30px;
+        padding: 15px;
+    }
+}
+
+/* Medium devices (tablets, 481px to 768px) */
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+    .title h3 {
+        font-size: 2.5rem;
+    }
+    
+    .index_logo {
+        max-height: 150px;
+    }
+    
+    #login .form-signin {
+        max-width: 400px;
+    }
+    
+    .motto p:first-child {
+        font-size: 1.6rem !important;
+    }
+}
+
+/* Large devices (laptops/desktops, 769px to 1024px) */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+    .title h3 {
+        font-size: 2.8rem;
+    }
+    
+    .index_logo {
+        max-height: 160px;
+    }
+    
+    .motto p:first-child {
+        font-size: 1.8rem !important;
+    }
+}
+
+/* Extra large devices (desktops, 1025px and up) */
+@media only screen and (min-width: 1025px) {
+    .title h3 {
+        font-size: 3.5rem;
+    }
+    
+    .index_logo {
+        max-height: 200px;
+    }
+    
+    .motto p:first-child {
+        font-size: 2rem !important;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    #login .form-signin {
+        background: rgba(30, 30, 30, 0.95);
+    }
+    
+    #login .form-signin-heading,
+    #login .form-signin .checkbox {
+        color: #fff;
+    }
+    
+    .form-control {
+        background: #333;
+        border-color: #444;
+        color: #fff;
+    }
+    
+    .form-control:focus {
+        background: #3a3a3a;
+    }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+    .index_logo:hover,
+    .btn-info,
+    #login .navbar .nav > li > a {
+        transition: none;
+        transform: none;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    body {
+        background: #000;
+    }
+    
+    .title h3,
+    .chmsc,
+    .motto p,
+    footer {
+        text-shadow: 0 0 0;
+    }
+    
+    #login .form-signin {
+        background: #fff;
+        border: 3px solid #000;
+    }
+    
+    .form-control {
+        border: 2px solid #000;
+    }
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: #fff !important;
+        color: #000 !important;
+    }
+    
+    #login .form-signin {
+        background: #fff !important;
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+    }
+    
+    .btn-info,
+    .navbar {
+        display: none !important;
+    }
+}
+
+/* Loading animation for background */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+body {
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* Error state for form */
+.form-control.error {
+    border-color: #ff4444;
+    background: rgba(255, 68, 68, 0.05);
+}
+
+/* Success state for form */
+.form-control.success {
+    border-color: #00C851;
+    background: rgba(0, 200, 81, 0.05);
+}
+
+/* Password strength indicator */
+.password-strength {
+    height: 4px;
+    margin-top: 5px;
+    border-radius: 2px;
+    background: #eee;
+    overflow: hidden;
+}
+
+.password-strength-bar {
+    height: 100%;
+    width: 0%;
+    background: #ff4444;
+    transition: width 0.3s ease, background 0.3s ease;
+}
+
+.password-strength-bar.weak {
+    width: 25%;
+    background: #ff4444;
+}
+
+.password-strength-bar.medium {
+    width: 50%;
+    background: #ffbb33;
+}
+
+.password-strength-bar.strong {
+    width: 75%;
+    background: #00C851;
+}
+
+.password-strength-bar.very-strong {
+    width: 100%;
+    background: #007E33;
+}
+
+/* Remember me checkbox styling */
+.checkbox label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.checkbox input[type="checkbox"] {
+    margin-right: 8px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+/* Forgot password link */
+.forgot-password {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.forgot-password a {
+    color: #3B5998;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
